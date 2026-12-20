@@ -218,7 +218,7 @@ a {
     #tableOfContents {
         float: right;
         position: fixed;
-        right: 0px;
+        right: 10px;
         top: 100px;
         z-index: 1;
         max-height: calc(100vh - 120px);
